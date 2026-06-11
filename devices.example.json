@@ -1,0 +1,11 @@
+{
+  "broadcast": "192.168.1.255",
+  "devices": [
+    {
+      "name": "mypc",
+      "description": "Example desktop - rename and fill in your own values",
+      "mac": "AA:BB:CC:DD:EE:FF",
+      "ip": "192.168.1.50"
+    }
+  ]
+}

@@ -19,6 +19,15 @@ nvm use
 - The target machine must have **Wake-on-LAN enabled** (BIOS + OS). See
   [Target setup](#target-setup) below.
 
+## Setup
+
+Create your local device config from the template (see [Configuration](#configuration)):
+
+```bash
+cp devices.example.json devices.json
+# then edit devices.json with your machines
+```
+
 ## Usage
 
 ```bash
@@ -59,7 +68,14 @@ alias wake='node ~/projects/wake/wake.js'
 
 ## Configuration
 
-Devices live in [`devices.json`](./devices.json). Add or remove entries over time:
+Devices live in `devices.json`, which is **git-ignored** so your own MACs/IPs
+stay out of the repo. Create it from the template on first use:
+
+```bash
+cp devices.example.json devices.json
+```
+
+Then edit `devices.json` to add or remove entries over time:
 
 ```json
 {

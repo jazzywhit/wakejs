@@ -1,3 +1,6 @@
+# Local device config (contains your own MACs/IPs). Copy from devices.example.json
+devices.json
+
 # Dependencies (none currently, but just in case)
 node_modules/
 
