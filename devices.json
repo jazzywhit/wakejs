@@ -1,0 +1,11 @@
+{
+  "broadcast": "192.168.138.255",
+  "devices": [
+    {
+      "name": "astral",
+      "description": "MSI X670E Tomahawk desktop (Realtek 2.5GbE)",
+      "mac": "D8:43:AE:B7:4D:F9",
+      "ip": "192.168.138.112"
+    }
+  ]
+}
